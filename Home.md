@@ -1,0 +1,1 @@
+Im making a simple avoid the enemy game. The objective of the game is to avoid the enemy of as long as possible. If you select hard then the player will move slower than if you were playing on easy
